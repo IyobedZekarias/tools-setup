@@ -1,0 +1,10 @@
+theme = Synthwave Everything
+font-family = JetBrainsMono Nerd Font
+font-size = 12
+mouse-hide-while-typing = true
+window-decoration = true
+# keybind = global:cmd+/=toggle_quick_terminal
+macos-option-as-alt = true
+background-opacity = 0.9
+background-blur-radius = 90 
+
